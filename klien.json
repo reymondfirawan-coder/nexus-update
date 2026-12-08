@@ -14,5 +14,9 @@
   "NEXUS-KLIEN-1002": {
     "aktif": true,
     "expired": "2027-01-08"
+  },
+  "NEXUS-PROX-001": {
+    "aktif": true,
+    "expired": "2027-01-08"
   }
 }
