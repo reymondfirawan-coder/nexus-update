@@ -1,5 +1,9 @@
 {
-  "PEMBELI_01": {
+  "NEXUS-ADMIN-0001": {
+    "aktif": true,
+    "expired": "2099-12-31"
+  },
+  "NEXUS-KLIEN-1001": {
     "aktif": true,
     "expired": "2027-01-08"
   }
